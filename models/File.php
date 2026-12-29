@@ -43,7 +43,7 @@ class File extends ActiveRecord
     }
 
     /**
-     * @return FileQuery
+     * @return FileQuery<static>
      */
     public static function find()
     {

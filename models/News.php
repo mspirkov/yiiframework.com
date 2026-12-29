@@ -183,7 +183,7 @@ class News extends ActiveRecord implements Linkable, ObjectIdentityInterface, En
 
     /**
      * @inheritdoc
-     * @return NewsQuery the active query used by this AR class.
+     * @return NewsQuery<static> the active query used by this AR class.
      */
     public static function find()
     {

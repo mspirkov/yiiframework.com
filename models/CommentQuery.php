@@ -7,6 +7,9 @@ use yii\db\ActiveQuery;
 /**
  * Class CommentQuery
  *
+ * @template T of Comment|array<array-key, mixed> = Comment
+ * @extends ActiveQuery<T>
+ *
  * @see Comment
  */
 class CommentQuery extends ActiveQuery

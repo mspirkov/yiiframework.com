@@ -342,7 +342,7 @@ MARKDOWN;
 
     /**
      * @inheritdoc
-     * @return ExtensionQuery the active query used by this AR class.
+     * @return ExtensionQuery<static> the active query used by this AR class.
      */
     public static function find()
     {

@@ -44,7 +44,7 @@ class Comment extends ActiveRecord implements ObjectIdentityInterface
     }
 
     /**
-     * @return CommentQuery
+     * @return CommentQuery<static>
      */
     public static function find()
     {

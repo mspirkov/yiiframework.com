@@ -7,8 +7,8 @@ use yii\db\ActiveQuery;
 /**
  * Class UserQuery
  *
- * @method User[]|array all($db = null)
- * @method User|array|null one($db = null)
+ * @template T of User|array<array-key, mixed> = User
+ * @extends ActiveQuery<T>
  *
  * @see User
  */

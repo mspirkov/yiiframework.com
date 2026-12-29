@@ -7,6 +7,9 @@ use yii\db\ActiveQuery;
 /**
  * Class FileQuery
  *
+ * @template T of File|array<array-key, mixed> = File
+ * @extends ActiveQuery<T>
+ *
  * @see File
  */
 class FileQuery extends ActiveQuery

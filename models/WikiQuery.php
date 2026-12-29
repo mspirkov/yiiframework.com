@@ -7,8 +7,8 @@ use yii\db\ActiveQuery;
 /**
  * Class WikiQuery
  *
- * @method Wiki[]|array all($db = null)
- * @method Wiki|array|null one($db = null)
+ * @template T of Wiki|array<array-key, mixed> = Wiki
+ * @extends ActiveQuery<T>
  *
  * @see Wiki
  */

@@ -119,7 +119,7 @@ class Wiki extends ActiveRecord implements Linkable, ObjectIdentityInterface, En
     }
 
     /**
-     * @return WikiQuery
+     * @return WikiQuery<static>
      */
     public static function find()
     {

@@ -5,8 +5,8 @@ namespace app\models;
 use yii\db\ActiveQuery;
 
 /**
- * @method ContentShare[]|array all($db = null)
- * @method ContentShare|array|null one($db = null)
+ * @template T of ContentShare|array<array-key, mixed> = ContentShare
+ * @extends ActiveQuery<T>
  *
  * @see ContentShare
  */

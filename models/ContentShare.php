@@ -143,7 +143,7 @@ class ContentShare extends ActiveRecord
     /**
      * @inheritdoc
      *
-     * @return ContentShareQuery the active query used by this AR class.
+     * @return ContentShareQuery<static> the active query used by this AR class.
      */
     public static function find()
     {
