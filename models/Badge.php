@@ -29,7 +29,7 @@ abstract class Badge extends ActiveRecord
     }
 
     /**
-     * @return BadgeQuery<static>
+     * @return BadgeQuery<Badge>
      */
     public static function find()
     {
